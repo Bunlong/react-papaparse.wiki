@@ -10,7 +10,7 @@
     dropFile: {
       width: 100,
       height: 120,
-      background: 'red',
+      background: '#ccc',
       fileSizeInfo: {
         color: '#fff',
         backgroundColor: '#000',
