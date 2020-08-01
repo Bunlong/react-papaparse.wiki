@@ -9,10 +9,10 @@
   style={{
     dropArea: {
       borderStyle: 'dashed',
-      borderColor: GREY,
+      borderColor: '#ccc',
       borderRadius: 20,
       borderWidth: 2,
-      backgroundColor: '#០០០',
+      backgroundColor: '#ccc',
     },
     dropFile: {
       width: 100,
