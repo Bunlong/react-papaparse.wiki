@@ -7,6 +7,13 @@
   addRemoveButton
   onRemoveFile={this.handleOnRemoveFile}
   style={{
+    dropArea: {
+      borderStyle: 'dashed',
+      borderColor: GREY,
+      borderRadius: 20,
+      borderWidth: 2,
+      backgroundColor: '#០០០',
+    },
     dropFile: {
       width: 100,
       height: 120,
