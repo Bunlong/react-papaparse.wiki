@@ -8,10 +8,11 @@
   onRemoveFile={this.handleOnRemoveFile}
   style={{
     dropArea: {
-      borderStyle: 'dashed',
-      borderColor: '#ccc',
+      borderColor: 'pink',
       borderRadius: 20,
-      borderWidth: 2,
+    },
+    dropAreaActive: {
+      borderColor: 'red',
     },
     dropFile: {
       width: 100,
